@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=220&section=header&text=Mizan&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Arabic%20Personal%20Finance%20%26%20Installments%20App&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Mizan Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="Mizan Header Banner" />
 
 <h3>⚖️ ميزان — Mizan (<code>comptition_first_project</code>)</h3>
 
@@ -201,6 +201,6 @@ comptition_first_project/
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=120&section=footer&text=Built%20with%20Flutter%20by%20Omar%20Khalifa&fontSize=16&fontColor=FFFFFF&fontAlignY=68" width="100%" alt="Mizan Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="Mizan Footer Banner" />
 
 </div>
